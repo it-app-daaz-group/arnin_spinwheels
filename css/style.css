@@ -80,15 +80,16 @@ body {
 }
 
 .modal-content {
-    background: linear-gradient(135deg, #ffffff, #f0f0f0);
+    background: linear-gradient(135deg, #1a1a2e, #2b2d42); /* Dark theme gradient */
     padding: 40px;
     border-radius: 20px;
     text-align: center;
-    color: #333;
-    box-shadow: 0 0 50px rgba(255, 255, 255, 0.2);
+    color: #fff; /* White text */
+    box-shadow: 0 0 50px rgba(67, 97, 238, 0.3); /* Blueish shadow */
     transform: scale(1);
     transition: transform 0.3s;
     min-width: 300px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .hidden .modal-content {
