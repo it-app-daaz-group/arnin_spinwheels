@@ -1,0 +1,20 @@
+{
+  "name": "arnin-spinwheels",
+  "version": "1.0.0",
+  "description": "Aplikasi Spin Wheel Doorprize",
+  "main": "js/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "dependencies": {
+    "three": "^0.160.0"
+  }
+}
