@@ -9,8 +9,8 @@ export class Arrow {
         // Membuat bentuk Cone (Kerucut) terbalik sebagai penunjuk
         const geometry = new THREE.ConeGeometry(0.5, 1.5, 32);
         const material = new THREE.MeshStandardMaterial({ 
-            color: 0xFFD700, // Warna Emas
-            metalness: 0.7,
+            color: 0xEEEEEE, // Warna Silver/Putih
+            metalness: 0.8,
             roughness: 0.2
         });
         

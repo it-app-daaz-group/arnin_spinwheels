@@ -61,7 +61,16 @@ export class Wheel {
         const centerY = size / 2;
         const radius = size / 2;
 
-        const colors = ['#FF5733', '#33FF57', '#3357FF', '#FF33A8', '#FFC300', '#DAF7A6', '#581845', '#900C3F'];
+        const colors = [
+            '#F72585', // Pink
+            '#7209B7', // Purple
+            '#3A0CA3', // Dark Blue
+            '#4361EE', // Blue
+            '#4CC9F0', // Light Blue
+            '#FFD60A', // Yellow
+            '#FF9E00', // Orange
+            '#FB5607'  // Red Orange
+        ];
 
         ctx.clearRect(0, 0, size, size);
 
